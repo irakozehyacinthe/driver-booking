@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "driver-booking-7686a",
+    "staging": "onlineticket-booking"
+  },
+  "targets": {},
+  "etags": {}
+}
